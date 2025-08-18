@@ -15,12 +15,12 @@ struct ContentView: View {
                 .foregroundStyle(.tint)
             Text("Hello, world!")
             Button("Test Get Movies") {
-                           testKmmClasses()
-                       }
-                       .padding()
-                       .background(Color.blue)
-                       .foregroundColor(.white)
-                       .cornerRadius(8)
+                testKmmClasses()
+            }
+            .padding()
+            .background(Color.blue)
+            .foregroundColor(.white)
+            .cornerRadius(8)
         }.padding()
     }
     
@@ -29,9 +29,9 @@ struct ContentView: View {
         let shareKoin = ShareKoin()
         let getMoviesUseCase = shareKoin.getGetMoviesUseCaseIos()
         getMoviesUseCase.invoke(searchQuery:"",onResult:{moviesList in
-        print(moviesList)
+            print(moviesList)
         },onError:{  error in
-            
+            print(error)
         })
     }
 }
