@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		DD65C3EF2E50B73E00EA56DF /* KMMShared.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DD65C3EE2E50B73D00EA56DF /* KMMShared.framework */; };
+		DD65C3F02E50B73E00EA56DF /* KMMShared.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = DD65C3EE2E50B73D00EA56DF /* KMMShared.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		DDF118132E5096230066F158 /* MovieAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDF118122E5096230066F158 /* MovieAppApp.swift */; };
 		DDF118152E5096230066F158 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDF118142E5096230066F158 /* ContentView.swift */; };
 		DDF118172E5096240066F158 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DDF118162E5096240066F158 /* Assets.xcassets */; };
@@ -33,7 +35,22 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		DD65C3F12E50B73E00EA56DF /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				DD65C3F02E50B73E00EA56DF /* KMMShared.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		DD65C3EE2E50B73D00EA56DF /* KMMShared.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = KMMShared.framework; path = ../../MovieApp/shared/build/bin/iosSimulatorArm64/debugFramework/KMMShared.framework; sourceTree = "<group>"; };
 		DDF1180F2E5096230066F158 /* MovieApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MovieApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		DDF118122E5096230066F158 /* MovieAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieAppApp.swift; sourceTree = "<group>"; };
 		DDF118142E5096230066F158 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -44,6 +61,8 @@
 		DDF118292E5096240066F158 /* MovieAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MovieAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		DDF1182D2E5096240066F158 /* MovieAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieAppUITests.swift; sourceTree = "<group>"; };
 		DDF1182F2E5096240066F158 /* MovieAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		DDF1183D2E509CE30066F158 /* shared.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = shared.xcframework; path = ../../MovieApp/shared/build/XCFrameworks/shared.xcframework; sourceTree = "<group>"; };
+		DDF1184A2E50AAC50066F158 /* shared.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = shared.xcframework; path = ../../ios_framework/XCFrameworks/shared.xcframework; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,6 +70,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DD65C3EF2E50B73E00EA56DF /* KMMShared.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +98,7 @@
 				DDF118222E5096240066F158 /* MovieAppTests */,
 				DDF1182C2E5096240066F158 /* MovieAppUITests */,
 				DDF118102E5096230066F158 /* Products */,
+				DDF1183C2E509CE30066F158 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -127,6 +148,16 @@
 			path = MovieAppUITests;
 			sourceTree = "<group>";
 		};
+		DDF1183C2E509CE30066F158 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DD65C3EE2E50B73D00EA56DF /* KMMShared.framework */,
+				DDF1184A2E50AAC50066F158 /* shared.xcframework */,
+				DDF1183D2E509CE30066F158 /* shared.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -137,6 +168,7 @@
 				DDF1180B2E5096230066F158 /* Sources */,
 				DDF1180C2E5096230066F158 /* Frameworks */,
 				DDF1180D2E5096230066F158 /* Resources */,
+				DD65C3F12E50B73E00EA56DF /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -424,6 +456,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"MovieApp/Preview Content\"";
 				DEVELOPMENT_TEAM = ZJZT33YUAU;
 				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = /Users/trantung/Desktop/MovieApp/shared/build/bin/iosSimulatorArm64/debugFramework;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -453,6 +486,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"MovieApp/Preview Content\"";
 				DEVELOPMENT_TEAM = ZJZT33YUAU;
 				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = /Users/trantung/Desktop/MovieApp/shared/build/bin/iosSimulatorArm64/debugFramework;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;

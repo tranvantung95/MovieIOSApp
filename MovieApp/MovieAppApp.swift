@@ -6,9 +6,12 @@
 //
 
 import SwiftUI
-
+import KMMShared
 @main
 struct MovieAppApp: App {
+    init() {
+           KoinInitializer().initialize()
+    }
     var body: some Scene {
         WindowGroup {
             ContentView()
